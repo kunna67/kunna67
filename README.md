@@ -10,10 +10,6 @@ I'm **Kunnal Bansal**, a **Computer Science Engineering graduate** and software 
 - **Engineering Approach:** Passionate about clean RESTful architecture, thoughtful data modeling, and scalable real-world software products.
 - **Continuous Growth:** Constantly learning and refining fundamentals by shipping practical, hands-on projects.
 
-<div align="center">
-  <img src="/divider.svg" alt="Section Divider" width="100%" />
-</div>
-
 - I love❤ to make **exciting projects**. <br/>
 
 - I really enjoy learning🚀 new languages and currently learning   **React⚛ and Typescript**.<br/>
