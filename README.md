@@ -2,6 +2,18 @@
 
 <h2 align="center">A passionate computer science student from India</h2>
 
+## About Me
+
+I'm **Kunnal Bansal**, a **Computer Science Engineering graduate** and software developer focused on **backend engineering** and **full-stack web development**.
+
+- **Core Focus:** Building reliable, maintainable systems with **Java**, **Spring Boot**, **system design principles**, relational & NoSQL **databases**, and **cloud technologies**.
+- **Engineering Approach:** Passionate about clean RESTful architecture, thoughtful data modeling, and scalable real-world software products.
+- **Continuous Growth:** Constantly learning and refining fundamentals by shipping practical, hands-on projects.
+
+<div align="center">
+  <img src="./assets/divider.svg" alt="Section Divider" width="100%" />
+</div>
+
 - I love❤ to make **exciting projects**. <br/>
 
 - I really enjoy learning🚀 new languages and currently learning   **React⚛ and Typescript**.<br/>
